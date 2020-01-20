@@ -1,18 +1,19 @@
 _This is the documentation of the flask server API._
 ### /user
-* **get** returns a user.
-* **put** update a user.
-* **delete** delete a user.
-* **post** create a user.
+* (**get** returns a user.) 
+* (**put** update a user.)
+* (**delete** delete a user.)
+* **post** create a user. return: valid, send parameter: **registerUser** 
 ### /login
 * **post** make a login, server will return a cookie.
 ### /application
 * **get** returns a userApplication, send parameters: **user**.
-* **put** update a application
-* **delete** delete a application
+* (**put** update a application)
+* (**delete** delete a application)
 * **post** create a application, send parameters: **userApplicaton**, return: valid
 ### /listApplication
 * **get** returns a list of applications as: **user** list, send parameter: **userApplication**.
 
 _**userApplication**: Time period that the applicant can work for, application date, competence, name, status.  
-**user**: First name, last name and application date_
+**user**: First name, last name and application date  
+**registerUser**: First name, last name, email address, date of birth, username, password._
