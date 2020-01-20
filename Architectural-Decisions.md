@@ -1,4 +1,4 @@
-This document will show the architectural decisions of the project.
+_This document will show the architectural decisions of the project._
 
 ### The program is written with React as a frontend and Python flask as backend.
 * React will be used because it's a fast way to develop a view for the user. Some members also have experience with development in react.
