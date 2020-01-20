@@ -1,0 +1,1 @@
+This page displays the Architectural Diagrams that describe the system.
