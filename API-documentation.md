@@ -1,5 +1,5 @@
 _This is the documentation of the flask server API._
-### Request /user
+### /user
 * **get** returns a user.
 * **put** update a user.
 * **delete** delete a user.
