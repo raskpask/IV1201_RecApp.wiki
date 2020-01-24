@@ -1,3 +1,9 @@
-This page displays the Architectural Diagrams that describe the system.
+**This page displays the Architectural Diagrams that describe the system.**
 
-![Website Structure Diagram](https://github.com/raskpask/IV1201_RecApp/blob/master/websiteStructureDiagram.png)
+
+<br>
+<br>
+
+![Website Flow Diagram](https://github.com/raskpask/IV1201_RecApp/blob/master/doc/diagrams/websiteStructureDiagram.png)
+
+_figure 1: Diagram of the flow of the website._
