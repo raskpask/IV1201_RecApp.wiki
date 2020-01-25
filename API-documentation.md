@@ -1,8 +1,7 @@
 _This is the documentation of the flask server API._
 ### /api/user
 * **get** returns a user.
-* (**put** update a user.)
-
+* **put** update a user.
 * (**delete** delete a user.)
 * **post** create a user. return: **valid**, send parameter: **registerUser** 
 ### /api/login
