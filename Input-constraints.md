@@ -7,7 +7,7 @@
 * Must only contain Unicode characters.
 ### Email
 * Must be longer than 0 characters.
-* Must be a valid email on the 'form abc@de.fg'
+* Must be a valid email on the form 'abc@de.fg'
 ### Date
 * Must be a date picked from the calendar.
 * The date cannot be from later than today.
