@@ -15,8 +15,13 @@ _This is the documentation of the flask server API._
 ### /api/listApplication
 * **get** returns a list of applications as: **user** list, send parameter: **userApplication**.
 
+### /api/competence
+* **get** returns a list of applications as: list **competence**,
+
 _**userApplication**: Time period that the applicant can work for, application date, competence, name, status.  
 **user**: First name, last name and application date.  
 **registerUser**: First name, last name, email address, date of birth, username, password.  
-**vaild**: Boolean for if the request was successfully made._
+**vaild**: Boolean for if the request was successfully made.
+**competence**: list of competences {competence_id, name}_
+
 
