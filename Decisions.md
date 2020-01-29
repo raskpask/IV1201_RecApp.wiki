@@ -13,4 +13,5 @@ _This document will show the architectural decisions of the project._
 * The group has previous experience with axios and it can also handle RESTful requests.
 
 ### SQL statements are entered using prepared statements.
+* This is done to prevent SQL injections into the database. 
 * However, there is one exception where data is entered directly as a string to enable the sending of an array to the database. This lowers the security, but this is mitigated by checking the contents of the array before entering it. 
