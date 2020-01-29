@@ -11,9 +11,9 @@ _This is the documentation of the flask server API._
 * **delete** logout, server will delete cookie.
 ### /api/application
 * **get** returns list **userApplication**s, send parameters: **listCompetenceID**,  **availability** , **name**, **applicationDate**.
-* **put** update a application
-* (**delete** delete a application)
-* **post** create a application, return: **valid**, send parameters: **userApplicaton**.
+* **put** update a application returns: **valid**, send parameter: **status**
+(**delete** delete a application)
+* **post** create a application, returns: **valid**, send parameters: **userApplicaton**.
 
 ### /api/competence
 * **get** returns a list of applications as: list **competence**,
@@ -24,6 +24,7 @@ _**userApplication**: Time period that the applicant can work for, application d
 **vaild**: Boolean for if the request was successfully made.  
 **competence**: list of competences {competence_id, name}.  
 **availability**: {startDate: date, endDate: date}.  
-**applicationDate**: {startDate:date, endDate: date}._
+**applicationDate**: {startDate:date, endDate: date}.  
+**status**: 0,1,2 for unhandled, accepted, rejected_
 
 
