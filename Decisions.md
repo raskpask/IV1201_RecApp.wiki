@@ -15,3 +15,9 @@ _This document will show the architectural decisions of the project._
 ### SQL statements are entered using prepared statements.
 * This is done to prevent SQL injections into the database. 
 * However, there is one exception where data is entered directly as a string to enable the sending of an array to the database. This lowers the security, but this is mitigated by checking the contents of the array before entering it. 
+
+## Testing
+## API
+* The api will be tested during CI using the application Postman.
+* The backend will be tested using Jest.
+* The frontend will be tested using #####
