@@ -1,4 +1,4 @@
-_This is the documentation of the flask server API._
+_This is the documentation of the express.js server API._
 ### /api/user
 * **get** returns a user.
 * **put** update a user.
