@@ -1,8 +1,9 @@
 _This document will show the architectural decisions of the project._
 
-### The program is written with React as a frontend and Python flask as backend.
+### The program is written with React as a frontend and and express.js server as backend.
 * React will be used because it's a fast way to develop a view for the user. Some members also have experience with development in react.
-* Flask and python is used because some of the members have programmed with python and flask before. The application is small and flask is a small framework. This will shorten the startup time for the project and also minimize the risk of not completing the project. 
+* The backend was switched from python to express.js since there were large problems with deploying the python application to Heroku.
+
 ### The documentation is written in English.
 * This is done because all the members of the group are used to program and write documentation in English.
 ### Communication will be done in slack and messenger.
