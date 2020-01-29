@@ -3,7 +3,9 @@ _This is the documentation of the flask server API._
 * **get** returns a user.
 * **put** update a user.
 * (**delete** delete a user.)
-* **post** create a user. return: **valid**, send parameter: **registerUser** 
+* **post** create a user. returns: **valid**, send parameter: **registerUser** 
+### /api/username
+* **get** checks if a username is available. returns: "Username not taken" or "Username taken"
 ### /api/authentication
 * **post** make a login, server will return a cookie.
 * **delete** logout, server will delete cookie.
