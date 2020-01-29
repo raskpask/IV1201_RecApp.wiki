@@ -11,8 +11,8 @@ _This is the documentation of the flask server API._
 * **delete** logout, server will delete cookie.
 ### /api/application
 * **get** returns list **userApplication**s, send parameters: **listCompetenceID**,  **availability** , **name**, **applicationDate**.
-* **put** update a application returns: **valid**, send parameter: **status**
-(**delete** delete a application)
+* **put** update a application returns: **valid**, send parameter: **status**  
+* (**delete** delete a application)
 * **post** create a application, returns: **valid**, send parameters: **userApplicaton**.
 
 ### /api/competence
