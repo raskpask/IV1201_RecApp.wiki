@@ -11,3 +11,6 @@ _This document will show the architectural decisions of the project._
 * Slack is used to talk about programming and project problems during office hours. Slack is better to organize different topic that's why messenger isn't used all the time.
 ### Axios is used in frontend to make requests to backend.
 * The group has previous experience with axios and it can also handle RESTful requests.
+
+### SQL statements are entered using prepared statements.
+* However, there is one exception where data is entered directly as a string to enable the sending of an array to the database. This lowers the security, but this is mitigated by checking the contents of the array before entering it. 
