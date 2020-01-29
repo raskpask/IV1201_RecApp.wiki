@@ -8,7 +8,7 @@ _This is the documentation of the flask server API._
 * **post** make a login, server will return a cookie.
 * **delete** logout, server will delete cookie.
 ### /api/application
-* **get** returns a **userApplication**, send parameters: **user**.
+* **get** returns list **userApplication**s, send parameters: **listCompetenceID**, **availability**,**name**,**applicationDate**.
 * (**put** update a application)
 * (**delete** delete a application)
 * **post** create a application, return: **valid**, send parameters: **userApplicaton**.
@@ -22,6 +22,8 @@ _**userApplication**: Time period that the applicant can work for, application d
 **user**: First name, last name and application date.  
 **registerUser**: First name, last name, email address, date of birth, username, password.  
 **vaild**: Boolean for if the request was successfully made.
-**competence**: list of competences {competence_id, name}_
+**competence**: list of competences {competence_id, name}
+**availability**: {startDate: date, endDate: date}
+**applicationDate**: {startDate:date, endDate: date}_
 
 
