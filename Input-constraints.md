@@ -5,7 +5,7 @@
 ### Last Name
 * Must be longer than 0 characters.
 * Must only contain Unicode characters.
-### Emailhttps://github.com/raskpask/IV1201_RecApp/wiki/_new
+### Email
 * Must be longer than 0 characters.
 * Must be a valid email on the form 'abc@de.fg'
 ### Date
