@@ -12,9 +12,12 @@ _This document will show the architectural decisions of the project._
 ### Axios is used in frontend to make requests to backend.
 * The group has previous experience with axios and it can also handle RESTful requests.
 
+## Database
 ### SQL statements are entered using prepared statements.
 * This is done to prevent SQL injections into the database. 
 * However, there is one exception where data is entered directly as a string to enable the sending of an array to the database. This lowers the security, but this is mitigated by checking the contents of the array before entering it. 
+### Database
+* The database will only have added columns and tables. Nothing will be deleted so it is possible to migrate the old database to the new. It also made i easier to use the migration script and then just add a few columns and a table. 
 
 ## Testing
 ### API
