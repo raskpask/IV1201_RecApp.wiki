@@ -3,4 +3,4 @@
 * How much logging is required?
 * How much testing?
 * Can competences be removed?
-* Do does the user need to be validated from every page or is it enough to just guide the user and make it impossible to get to the wrong page without editing the link?
+* Do the user need to be validated from every page or is it enough to just guide the user and make it impossible to get to the wrong page without editing the link?
