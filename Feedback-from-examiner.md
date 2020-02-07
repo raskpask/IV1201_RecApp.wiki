@@ -1,4 +1,4 @@
-**Report 1
+## Report 1
 * Separate the routes from the server
 * Separate the language file from the app file
 * Restrict access to pages depending on privilege level, since an applicant could confirm their own application 
