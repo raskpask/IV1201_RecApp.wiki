@@ -1,0 +1,12 @@
+**Report 1
+* Separate the routes from the server
+* Separate the language file from the app file
+* Restrict access to pages depending on privilege level, since an applicant could confirm their own application 
+* Confirm that single line queries do not require dedicated transaction management
+* More tests are required
+* Keep the mobile application in mind
+
+* Remember to write about the database and related decisions in the final report
+* To get points for logging there must be a well thought out approach and implementation
+* How will handover be handled?
+* More comments and documentation are required 
