@@ -6,6 +6,7 @@ _This document will show the architectural decisions of the project._
 * The backend was switched from python to express.js since there were large problems with deploying the python application to Heroku.
 ### Axios is used in frontend to make requests to backend.
 * The group has previous experience with axios and it can also handle RESTful requests.
+### If the user logs in on another computer the previous computer will be logged. 
 
 ## Documentation
 ### The documentation is written in English.
@@ -32,3 +33,9 @@ _This document will show the architectural decisions of the project._
 * The api will be tested during CI using the application Postman.
 * The backend will be tested using Jest.
 * The frontend will be tested using #####
+
+## Logging
+* Log if user enters the wrong password 3 times. This is done using a cookie that contains a counter. 
+* Log if an error is thrown.
+** Connection errors
+** Internal server error
