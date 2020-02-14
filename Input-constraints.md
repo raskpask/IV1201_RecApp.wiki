@@ -23,6 +23,7 @@
 ### Competence
 * The user must choose a competency that is on the list.
 * The user must enter a valid number of years. They can be on the form xx.yyy or xx,yyy, where x and y are integers.
+* There can only be one of each competence.
 ### Availability
 * The dates must be picked with the date picker. 
 * The start date must be later than the end date.
