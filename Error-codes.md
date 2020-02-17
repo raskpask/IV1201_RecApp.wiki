@@ -16,3 +16,7 @@
 * DUPLICATE_USER_ERROR: 'The user already exists try another username'
 * DUPLICATE_APPLICATION_ERROR: 'The user already as an application'
 * NO_APPLICATION_ERROR: 'Could not find application'
+* NO_COMPETENCE_ERROR: 'The client did not send competences'
+* NO_AVAILABILITY_ERROR: 'The client did not send availability dates''
+* APPLICATION_EDITED_ERROR: 'The application was updated after the user checked the status'
+* NO_TOKEN_ERROR: 'Could not find token'
