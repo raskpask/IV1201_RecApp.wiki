@@ -2,7 +2,6 @@ _This is the documentation of the express.js server API._
 ### /api/user
 * **get** returns a user.
 * **put** update a user.
-* (**delete** delete a user.)
 * **post** create a user. returns: **valid**, send parameter: **registerUser** 
 ### /api/username
 * **get** checks if a username is available. returns: "Username not taken" or "Username taken"
@@ -12,7 +11,6 @@ _This is the documentation of the express.js server API._
 ### /api/application
 * **get** returns list **userApplication**s, send parameters: **listCompetenceID**,  **availability** , **name**, **applicationDate**.
 * **put** update a application returns: **valid**, send parameter: **status**  
-* (**delete** delete a application)
 * **post** create a application, returns: **valid**, send parameters: **userApplicaton**.
 
 ### /api/competence
