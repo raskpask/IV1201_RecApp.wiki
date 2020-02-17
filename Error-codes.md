@@ -1,3 +1,4 @@
+## Error codes
 * CONNECTION_ERROR: 'The connection the to database could not be made.',
 * UNKNOWN_ERROR: 'Some internal error occured'
 * INTSERTING_USER_ERROR: 'Problem when the user was to be insterted to the database.'
