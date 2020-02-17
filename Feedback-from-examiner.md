@@ -6,7 +6,7 @@
 * More tests are required ()
 * Keep the mobile application in mind (X)
 
-* Remember to write about the database and related decisions in the final report
+* Remember to write about the database and related decisions in the final report ()
 * To get points for logging there must be a well thought out approach and implementation ()
 * How will handover be handled? ()
 * More comments and documentation are required ()
