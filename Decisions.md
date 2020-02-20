@@ -35,7 +35,6 @@ _This document will show the architectural decisions of the project._
 * The frontend will be tested manually. The application will be tested manually in the four major browser before the development branch is merged into the master branch. 
 
 ## Logging
-* Log if user enters the wrong password 3 times. This is done using a cookie that contains a counter. 
 * Log if an error is thrown.
 ** Connection errors
 ** Internal server error
