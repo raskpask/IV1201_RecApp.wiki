@@ -30,8 +30,7 @@ _This document will show the architectural decisions of the project._
 
 ## Testing
 ### API
-* The api will be tested during CI using the application Postman.
-* The backend will be tested using Jest.
+* The api will be tested during CI using the application Postman. This will be the only automated testing, and we are treating the server as a black box. Theses tests will give a stack trace when something does not work, so they can be used to find the errors. 
 * The frontend will be tested manually. The application will be tested manually in the four major browser before the development branch is merged into the master branch. 
 
 ## Logging
