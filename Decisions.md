@@ -24,6 +24,7 @@ _This document will show the architectural decisions of the project._
 * However, there is one exception where data is entered directly as a string to enable the sending of an array to the database. This lowers the security, but this is mitigated by checking the contents of the array before entering it. 
 ### Database
 * The database will only have added columns and tables. Nothing will be deleted so it is possible to migrate the old database to the new. It also made it easier to use the migration script and then just add a few columns and a table.
+* Passwords will not be encrypted in the application to facilitate the migration of the old database.
 ### Internationalization
 * There will be a column added to the competences table stating which language the name is written in. This together with an ID will be used to identify what competences will be shown to the user. If there is no competence matching the users language the first competence with that ID will be shown.
 * Languages are represented on the following format 'language name code - country code'. The names will be written according to ISO 639-1, and the countries according to ISO 3166-1 alpha-2.
